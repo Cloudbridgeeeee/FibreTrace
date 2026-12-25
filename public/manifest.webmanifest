@@ -1,0 +1,16 @@
+{
+  "name": "FibreTrace",
+  "short_name": "FibreTrace",
+  "description": "AI root-cause analysis for textile mills and dye houses. FibreTrace connects defect images, inspection notes, batch records and machine settings, ranks the materials and process conditions most likely to have contributed, and proposes investigation steps for quality teams to confirm.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf2e6",
+  "theme_color": "#faf2e6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
